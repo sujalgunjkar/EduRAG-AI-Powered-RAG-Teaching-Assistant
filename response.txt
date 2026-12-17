@@ -1,0 +1,7 @@
+For your question about Python being taught in a web development context, I'm not aware of any specific video in our Sigma web development course where Python is explicitly covered as a programming language.
+
+However, in Video 13, "Entities, Code tag and more on HTML", the instructor briefly mentions writing a code, but it's not clear if they're referring to Python or another programming language. 
+
+The content regarding coding is covered later in the course, but I'm not aware of any specific video that focuses solely on teaching Python.
+
+If you'd like to learn more about web development and Python, I can guide you on how to navigate our Sigma web development course. Alternatively, if you have any further questions related to HTML or web development, feel free to ask!
